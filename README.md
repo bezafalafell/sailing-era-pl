@@ -34,7 +34,7 @@ i nałoży łatki. Odinstalowanie: `odinstaluj.bat` / `./odinstaluj.sh` albo w S
 - Po aktualizacji gry przez Steam spolszczenie może zostać nadpisane. Uruchom wtedy instalator ponownie; jeśli zmieniła się wersja gry, instalator to wykryje i będzie potrzebna nowa wersja spolszczenia.
 
 ## O projekcie
-Tłumaczenie i narzędzia: **bezafalafell**, z pomocą AI (Claude, Anthropic) przy tłumaczeniu, czcionkach i instalatorze.
+Tłumaczenie i narzędzia: **bezafalafell** oraz **LLenka AI** (pomoc w czytaniu ekranu i wyłapywaniu błędów i literówek), z pomocą AI Claude (Anthropic) przy tłumaczeniu, czcionkach i instalatorze.
 Zgłoszenia błędów i uwagi do tłumaczenia: zakładka [Issues](../../issues).
 
 Gra należy do jej twórców. To nieoficjalny projekt fanowski, niezwiązany z GY Games ani bilibili. Jeśli właściciel praw sobie tego nie życzy,
